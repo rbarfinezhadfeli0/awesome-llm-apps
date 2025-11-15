@@ -1,0 +1,65 @@
+============================================================
+Starting Phase 2: Global Merges
+============================================================
+
+[1/7] Generating folder sub.md files...
+  Progress: 20/288
+  Progress: 40/288
+  Progress: 60/288
+  Progress: 80/288
+  Progress: 100/288
+  Progress: 120/288
+  Progress: 140/288
+  Progress: 160/288
+  Progress: 180/288
+  Progress: 200/288
+  Progress: 220/288
+  Progress: 240/288
+  Progress: 260/288
+  Progress: 280/288
+
+[2/7] Building global keywords.md...
+Building global keywords index...
+Found 911 keyword files
+Global keywords.md created (2260450 bytes)
+
+[3/7] Building global index.md...
+Building global index...
+Global index.md created (47156 bytes)
+
+[4/7] Building comprehensive_book.md...
+Building comprehensive book...
+Creating 9 chapters...
+Writing comprehensive book...
+Comprehensive book created (0.01 MB)
+
+[5/7] Validating links...
+Validating links...
+Error validating /home/user/awesome-llm-apps/docs/README_kw.md: '/advanced_ai_agents/multi_agent_apps/agent_teams/ai_travel_plan...`\n- **See:** [README.md docs](./README_docs.md' is not in the subpath of '/home/user/awesome-llm-apps/docs' OR one path is relative and the other is absolute.
+Error validating /home/user/awesome-llm-apps/docs/README_docs.md: '/advanced_ai_agents/multi_agent_apps/agent_teams/ai_travel_planner_agent_team' is not in the subpath of '/home/user/awesome-llm-apps/docs' OR one path is relative and the other is absolute.
+Error validating /home/user/awesome-llm-apps/docs/LICENSE_docs.md: '/home/user/awesome-llm-apps/index.md' is not in the subpath of '/home/user/awesome-llm-apps/docs' OR one path is relative and the other is absolute.
+Checked 293256 links, found 1840 broken
+
+[6/7] Creating verification report...
+Creating verification report...
+Verification report created
+
+[7/7] Finalizing...
+Finalizing manifest...
+Computing checksums...
+Computed 2785 checksums
+Manifest updated
+Creating README...
+README.md created
+
+============================================================
+Phase 2 Complete!
+============================================================
+
+{
+  "phase": 2,
+  "docs_created": 293,
+  "bytes_written": 10610031,
+  "words_added": 52758,
+  "broken_links": 1840
+}

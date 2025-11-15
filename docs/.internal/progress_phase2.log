@@ -1,0 +1,57 @@
+[2025-11-15T13:00:56.811738] ============================================================
+[2025-11-15T13:00:56.812122] Starting Phase 2: Global Merges
+[2025-11-15T13:00:56.812248] ============================================================
+[2025-11-15T13:00:56.812386] 
+[1/7] Generating folder sub.md files...
+[2025-11-15T13:00:56.961097]   Progress: 20/288
+[2025-11-15T13:00:57.014024]   Progress: 40/288
+[2025-11-15T13:00:57.075973]   Progress: 60/288
+[2025-11-15T13:00:57.162457]   Progress: 80/288
+[2025-11-15T13:00:57.249478]   Progress: 100/288
+[2025-11-15T13:00:57.310564]   Progress: 120/288
+[2025-11-15T13:00:57.354661]   Progress: 140/288
+[2025-11-15T13:00:57.398060]   Progress: 160/288
+[2025-11-15T13:00:57.436905]   Progress: 180/288
+[2025-11-15T13:00:57.507945]   Progress: 200/288
+[2025-11-15T13:00:57.574511]   Progress: 220/288
+[2025-11-15T13:00:57.630691]   Progress: 240/288
+[2025-11-15T13:00:57.680856]   Progress: 260/288
+[2025-11-15T13:00:57.742224]   Progress: 280/288
+[2025-11-15T13:00:57.769537] 
+[2/7] Building global keywords.md...
+[2025-11-15T13:00:57.769809] Building global keywords index...
+[2025-11-15T13:00:57.882233] Found 911 keyword files
+[2025-11-15T13:00:59.286577] Global keywords.md created (2260450 bytes)
+[2025-11-15T13:00:59.331190] 
+[3/7] Building global index.md...
+[2025-11-15T13:00:59.331543] Building global index...
+[2025-11-15T13:00:59.418325] Global index.md created (47156 bytes)
+[2025-11-15T13:00:59.418608] 
+[4/7] Building comprehensive_book.md...
+[2025-11-15T13:00:59.418794] Building comprehensive book...
+[2025-11-15T13:00:59.504659] Creating 9 chapters...
+[2025-11-15T13:00:59.508846] Writing comprehensive book...
+[2025-11-15T13:00:59.509281] Comprehensive book created (0.01 MB)
+[2025-11-15T13:00:59.509461] 
+[5/7] Validating links...
+[2025-11-15T13:00:59.509646] Validating links...
+[2025-11-15T13:01:00.484632] Error validating /home/user/awesome-llm-apps/docs/README_kw.md: '/advanced_ai_agents/multi_agent_apps/agent_teams/ai_travel_plan...`\n- **See:** [README.md docs](./README_docs.md' is not in the subpath of '/home/user/awesome-llm-apps/docs' OR one path is relative and the other is absolute.
+[2025-11-15T13:01:00.508494] Error validating /home/user/awesome-llm-apps/docs/README_docs.md: '/advanced_ai_agents/multi_agent_apps/agent_teams/ai_travel_planner_agent_team' is not in the subpath of '/home/user/awesome-llm-apps/docs' OR one path is relative and the other is absolute.
+[2025-11-15T13:01:00.509582] Error validating /home/user/awesome-llm-apps/docs/LICENSE_docs.md: '/home/user/awesome-llm-apps/index.md' is not in the subpath of '/home/user/awesome-llm-apps/docs' OR one path is relative and the other is absolute.
+[2025-11-15T13:04:50.243845] Checked 293256 links, found 1840 broken
+[2025-11-15T13:04:50.244204] 
+[6/7] Creating verification report...
+[2025-11-15T13:04:50.244534] Creating verification report...
+[2025-11-15T13:04:50.245795] Verification report created
+[2025-11-15T13:04:50.245960] 
+[7/7] Finalizing...
+[2025-11-15T13:04:50.246177] Finalizing manifest...
+[2025-11-15T13:04:50.246406] Computing checksums...
+[2025-11-15T13:04:51.063546] Computed 2785 checksums
+[2025-11-15T13:04:51.067853] Manifest updated
+[2025-11-15T13:04:51.068031] Creating README...
+[2025-11-15T13:04:51.068524] README.md created
+[2025-11-15T13:04:51.068659] 
+============================================================
+[2025-11-15T13:04:51.068804] Phase 2 Complete!
+[2025-11-15T13:04:51.068965] ============================================================

@@ -1,0 +1,37 @@
+{
+  "repo_source": "http://local_proxy@127.0.0.1:46582/git/rbarfinezhadfeli0/awesome-llm-apps",
+  "repo_fingerprint": "a7b7c64015bab06a51b47bcc609d06ef2545f952",
+  "files_scanned": 1016,
+  "docs_created": 2786,
+  "words_estimated": 793444,
+  "bytes_written": 40469382,
+  "errors": [],
+  "phase1": {
+    "files_processed": 913,
+    "docs_created": 2498,
+    "words_estimated": 740686,
+    "bytes_written": 29859351
+  },
+  "phase2": {
+    "docs_created": 293,
+    "bytes_written": 10610031,
+    "words_added": 52758,
+    "broken_links": 1840,
+    "checksums_computed": 2785
+  },
+  "deliverables": {
+    "manifest_json": true,
+    "verification_report_md": true,
+    "index_md": true,
+    "keywords_md": true,
+    "comprehensive_book_md": true,
+    "readme_md": true
+  },
+  "statistics": {
+    "markdown_files": 2786,
+    "total_size_mb": 43,
+    "folders_documented": 288,
+    "text_files_processed": 913,
+    "binary_files_documented": 103
+  }
+}
